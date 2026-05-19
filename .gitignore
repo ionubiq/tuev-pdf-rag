@@ -1,0 +1,13 @@
+.env
+venv/
+.python-version
+
+__pycache__/
+*.pyc
+
+/chroma_table_db/*
+!/chroma_table_db/.gitkeep
+/chroma_text_db/*
+!/chroma_text_db/.gitkeep
+
+tmp/
